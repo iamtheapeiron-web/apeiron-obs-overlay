@@ -4,9 +4,13 @@
 
 # APEIRON OBS Overlay
 
+> **APEIRON OBS Overlay теперь входит в [APEIRON Voice](https://github.com/iamtheapeiron-web/apeiron-voice).** Управление микрофоном Windows и OBS объединено в одном приложении. [Скачать RU](https://raw.githubusercontent.com/iamtheapeiron-web/apeiron-voice/637635ec14b44a83c54f35421210f9bb7d087829/downloads/APEIRON-Voice-v0.4.0-alpha.6-win-x64-RU.zip) · [Инструкция](https://github.com/iamtheapeiron-web/apeiron-voice/blob/main/README_RU.md).
+>
+> Ниже сохранена документация прежней версии. Перед запуском Voice закройте старую программу через трей.
+
 **APEIRON OBS Overlay** — лёгкая Windows-утилита для OBS Studio: показывает состояние микрофона поверх игры и добавляет глобальное управление микрофоном.
 
-> **Текущая версия:** `v0.2.0-beta.1`  
+> **Прежняя версия:** `v0.2.0-beta.1`  
 > **Платформа:** Windows 10/11 x64  
 > **Статус:** Beta, без цифровой подписи
 
