@@ -4,9 +4,13 @@
 
 # APEIRON OBS Overlay
 
+> **APEIRON OBS Overlay is now part of [APEIRON Voice](https://github.com/iamtheapeiron-web/apeiron-voice).** Control Windows and OBS microphones in one app. [Download EN](https://raw.githubusercontent.com/iamtheapeiron-web/apeiron-voice/637635ec14b44a83c54f35421210f9bb7d087829/downloads/APEIRON-Voice-v0.4.0-alpha.6-win-x64-EN.zip) · [Setup guide](https://github.com/iamtheapeiron-web/apeiron-voice#one-key-for-discord-and-obs).
+>
+> The instructions below cover the legacy app. Exit it from the tray before starting Voice.
+
 **APEIRON OBS Overlay** is a lightweight Windows microphone-status overlay and global hotkey controller for OBS Studio.
 
-> **Current release:** `v0.2.0-beta.1`  
+> **Legacy release:** `v0.2.0-beta.1`  
 > **Platform:** Windows 10/11 x64  
 > **Status:** Beta, unsigned
 
